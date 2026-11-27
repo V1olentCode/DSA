@@ -1,7 +1,7 @@
 # DSA
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 37 (Easy: 12, Medium: 20, Hard: 5)
+Solved: 38 (Easy: 12, Medium: 21, Hard: 5)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -9,6 +9,7 @@ Solved: 37 (Easy: 12, Medium: 20, Hard: 5)
 | 2243 | [Calculate Digit Sum of a String](2243-calculate-digit-sum-of-a-string/) | Easy | 2026-11-27 |
 | 39 | [Combination Sum](39-combination-sum/) | Medium | 2026-11-27 |
 | 40 | [Combination Sum II](40-combination-sum-ii/) | Medium | 2026-11-27 |
+| 472 | [Concatenated Words](472-concatenated-words/) | Hard | 2026-11-27 |
 | 2409 | [Count Days Spent Together](2409-count-days-spent-together/) | Easy | 2026-11-27 |
 | 3619 | [Count Islands With Total Value Divisible by K](3619-count-islands-with-total-value-divisible-by-k/) | Medium | 2026-11-27 |
 | 1267 | [Count Servers that Communicate](1267-count-servers-that-communicate/) | Medium | 2026-11-27 |
@@ -41,5 +42,5 @@ Solved: 37 (Easy: 12, Medium: 20, Hard: 5)
 | 2913 | [Subarrays Distinct Element Sum of Squares I](2913-subarrays-distinct-element-sum-of-squares-i/) | Easy | 2026-11-27 |
 | 3886 | [Sum of Sortable Integers](3886-sum-of-sortable-integers/) | Hard | 2026-11-27 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-11-27 |
-| 472 | [Concatenated Words](472-concatenated-words/) | Hard | 2026-11-27 |
+| 139 | [Word Break](139-word-break/) | Medium | 2026-11-27 |
 <!-- LEETHUB:TABLE:END -->
