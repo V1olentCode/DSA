@@ -1,7 +1,7 @@
 # DSA
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 41 (Easy: 13, Medium: 23, Hard: 5)
+Solved: 42 (Easy: 13, Medium: 23, Hard: 6)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -46,4 +46,5 @@ Solved: 41 (Easy: 13, Medium: 23, Hard: 5)
 | 3886 | [Sum of Sortable Integers](3886-sum-of-sortable-integers/) | Hard | 2026-12-07 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-07 |
 | 139 | [Word Break](139-word-break/) | Medium | 2026-12-07 |
+| 23 | [Merge k Sorted Lists](23-merge-k-sorted-lists/) | Hard | 2026-12-07 |
 <!-- LEETHUB:TABLE:END -->
