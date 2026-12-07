@@ -19,6 +19,7 @@ Solved: 41 (Easy: 13, Medium: 23, Hard: 5)
 | 41 | [First Missing Positive](41-first-missing-positive/) | Hard | 2026-12-07 |
 | 134 | [Gas Station](134-gas-station/) | Medium | 2026-12-07 |
 | 55 | [Jump Game](55-jump-game/) | Medium | 2026-12-07 |
+| 3 | [Longest Substring Without Repeating Characters](3-longest-substring-without-repeating-characters/) | Medium | 2026-12-07 |
 | 32 | [Longest Valid Parentheses](32-longest-valid-parentheses/) | Hard | 2026-12-07 |
 | 3723 | [Maximize Sum of Squares of Digits](3723-maximize-sum-of-squares-of-digits/) | Medium | 2026-12-07 |
 | 3727 | [Maximum Alternating Sum of Squares](3727-maximum-alternating-sum-of-squares/) | Medium | 2026-12-07 |
@@ -45,5 +46,4 @@ Solved: 41 (Easy: 13, Medium: 23, Hard: 5)
 | 3886 | [Sum of Sortable Integers](3886-sum-of-sortable-integers/) | Hard | 2026-12-07 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-07 |
 | 139 | [Word Break](139-word-break/) | Medium | 2026-12-07 |
-| 3 | [Longest Substring Without Repeating Characters](3-longest-substring-without-repeating-characters/) | Medium | 2026-12-07 |
 <!-- LEETHUB:TABLE:END -->
