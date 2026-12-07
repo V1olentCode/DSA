@@ -1,23 +1,17 @@
-// 750 ms | 247.6 MB
+// 72 ms | 19.3 MB
 class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
-        int f=0,n=s.length(),maxf=0;
-        for(int i=0;i<n;i++){
-            unordered_set<char> freq;
-            f=0;
-            for(int j=i;j<n;j++){
-                if(!freq.count(s[j])){
-                    freq.insert(s[j]);
-                    f++;
-                }
-                else{
-                   break;
-                }
-                if(maxf<f)
-                   maxf=f;
+        unordered_map<char,int> mp;
+        int l=0,ans=0;
+        for(int r=0;r<s.length();r++) {
+            mp[s[r]]++;
+            while(mp[s[r]]>1) {
+                mp[s[l]]--;
+                l++;
             }
+            ans=max(ans,r-l+1);
         }
-        return maxf;
+        return ans;
     }
 };
