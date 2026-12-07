@@ -1,7 +1,7 @@
 # DSA
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 40 (Easy: 13, Medium: 22, Hard: 5)
+Solved: 41 (Easy: 13, Medium: 23, Hard: 5)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -25,6 +25,7 @@ Solved: 40 (Easy: 13, Medium: 22, Hard: 5)
 | 3644 | [Maximum K to Sort a Permutation](3644-maximum-k-to-sort-a-permutation/) | Medium | 2026-12-07 |
 | 1541 | [Minimum Insertions to Balance a Parentheses String](1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium | 2026-12-07 |
 | 453 | [Minimum Moves to Equal Array Elements](453-minimum-moves-to-equal-array-elements/) | Medium | 2026-12-07 |
+| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | 2026-12-07 |
 | 3942 | [Minimum Operations to Sort a Permutation](3942-minimum-operations-to-sort-a-permutation/) | Medium | 2026-12-07 |
 | 3863 | [Minimum Operations to Sort a String](3863-minimum-operations-to-sort-a-string/) | Medium | 2026-12-07 |
 | 2333 | [Minimum Sum of Squared Difference](2333-minimum-sum-of-squared-difference/) | Medium | 2026-12-07 |
@@ -44,5 +45,5 @@ Solved: 40 (Easy: 13, Medium: 22, Hard: 5)
 | 3886 | [Sum of Sortable Integers](3886-sum-of-sortable-integers/) | Hard | 2026-12-07 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-07 |
 | 139 | [Word Break](139-word-break/) | Medium | 2026-12-07 |
-| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | 2026-12-07 |
+| 3 | [Longest Substring Without Repeating Characters](3-longest-substring-without-repeating-characters/) | Medium | 2026-12-07 |
 <!-- LEETHUB:TABLE:END -->
