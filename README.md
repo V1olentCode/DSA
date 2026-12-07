@@ -24,6 +24,7 @@ Solved: 42 (Easy: 13, Medium: 23, Hard: 6)
 | 3723 | [Maximize Sum of Squares of Digits](3723-maximize-sum-of-squares-of-digits/) | Medium | 2026-12-07 |
 | 3727 | [Maximum Alternating Sum of Squares](3727-maximum-alternating-sum-of-squares/) | Medium | 2026-12-07 |
 | 3644 | [Maximum K to Sort a Permutation](3644-maximum-k-to-sort-a-permutation/) | Medium | 2026-12-07 |
+| 23 | [Merge k Sorted Lists](23-merge-k-sorted-lists/) | Hard | 2026-12-07 |
 | 1541 | [Minimum Insertions to Balance a Parentheses String](1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium | 2026-12-07 |
 | 453 | [Minimum Moves to Equal Array Elements](453-minimum-moves-to-equal-array-elements/) | Medium | 2026-12-07 |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | 2026-12-07 |
@@ -46,5 +47,4 @@ Solved: 42 (Easy: 13, Medium: 23, Hard: 6)
 | 3886 | [Sum of Sortable Integers](3886-sum-of-sortable-integers/) | Hard | 2026-12-07 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-07 |
 | 139 | [Word Break](139-word-break/) | Medium | 2026-12-07 |
-| 23 | [Merge k Sorted Lists](23-merge-k-sorted-lists/) | Hard | 2026-12-07 |
 <!-- LEETHUB:TABLE:END -->
