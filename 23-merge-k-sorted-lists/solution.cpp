@@ -1,4 +1,4 @@
-// 4 ms | 18.9 MB
+// 1 ms | 18.3 MB
 /**
  * Definition for singly-linked list.
  * struct ListNode {
@@ -19,9 +19,8 @@ public:
     ListNode* mergeKLists(vector<ListNode*>& lists) {
         priority_queue<ListNode*, vector<ListNode*>, cmp> pq;
         for(auto head:lists) {
-            while(head!=nullptr) {
+            if(head!=nullptr) {
                 pq.push(head);
-                head=head->next;
             }
         }
         ListNode dummy(0);
@@ -31,6 +30,9 @@ public:
             pq.pop();
             tail->next=node;
             tail=tail->next;
+            if(node->next!=nullptr) {
+                pq.push(node->next);
+            }
         }
         tail->next=nullptr;
         return dummy.next;
