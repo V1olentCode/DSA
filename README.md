@@ -1,7 +1,7 @@
 # DSA
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 43 (Easy: 13, Medium: 24, Hard: 6)
+Solved: 44 (Easy: 13, Medium: 24, Hard: 7)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -30,6 +30,7 @@ Solved: 43 (Easy: 13, Medium: 24, Hard: 6)
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | 2026-12-29 |
 | 3942 | [Minimum Operations to Sort a Permutation](3942-minimum-operations-to-sort-a-permutation/) | Medium | 2026-12-29 |
 | 3863 | [Minimum Operations to Sort a String](3863-minimum-operations-to-sort-a-string/) | Medium | 2026-12-29 |
+| 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-12-29 |
 | 2333 | [Minimum Sum of Squared Difference](2333-minimum-sum-of-squared-difference/) | Medium | 2026-12-29 |
 | 3882 | [Minimum XOR Path in a Grid](3882-minimum-xor-path-in-a-grid/) | Medium | 2026-12-29 |
 | 268 | [Missing Number](268-missing-number/) | Easy | 2026-12-29 |
@@ -47,5 +48,5 @@ Solved: 43 (Easy: 13, Medium: 24, Hard: 6)
 | 3886 | [Sum of Sortable Integers](3886-sum-of-sortable-integers/) | Hard | 2026-12-29 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-29 |
 | 139 | [Word Break](139-word-break/) | Medium | 2026-12-29 |
-| 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-12-29 |
+| 30 | [Substring with Concatenation of All Words](30-substring-with-concatenation-of-all-words/) | Hard | 2026-12-29 |
 <!-- LEETHUB:TABLE:END -->
